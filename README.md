@@ -87,7 +87,7 @@ Open your browser and navigate to `http://localhost:8501` to access the applicat
 6. **Generate:** The question and retrieved context are sent to the Gemini API with strict instructions to remain grounded
 7. **Cite:** Sources and page numbers are displayed beneath the generated response
 
-## 🛠️ Technology Stack
+## 🛠️ Tech Stack
 
 - **[Streamlit](https://streamlit.io/)** - Interactive web UI framework
 - **[LangChain](https://www.langchain.com/)** - RAG framework and utilities
